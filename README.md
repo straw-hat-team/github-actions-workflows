@@ -27,10 +27,6 @@ A set of GitHub Actions Workflow Templates.
 - [elixir/umbrella-publish](./elixir/umbrella-publish/README.md): publish an Elixir package to Hex.pm from an Umbrella
   app setup.
 
-#### Git
-
-- [git/set-sht-bot-user](./git/set-sht-bot-user/README.md): set the Straw Hat Team Bot Git user.
-
 #### NodeJS
 
 - [nodejs/setup](./nodejs/setup/README.md): setup NodeJS, use `.tool-versions` file as a fallback for the version.
